@@ -15,12 +15,9 @@ body {
 }
 
 .app {
- .core{width:230px;height:230px;position:relative;display:inline-grid;place-items:center;border:0;border-radius:50%;background:#06121d;box-shadow:0 0 30px rgba(0,210,255,.45);cursor:pointer;touch-action:manipulation}
-.core i{position:absolute;border-radius:50%;animation:spin linear infinite}
-.core i:nth-child(1){inset:0;border:3px dashed #00dfff;animation-duration:20s}
-.core i:nth-child(2){inset:20px;border:6px solid transparent;border-top-color:#00dfff;border-bottom-color:#00dfff;animation-duration:4s;animation-direction:reverse}
-.core i:nth-child(3){inset:42px;border:4px dotted #ffa640;animation-duration:8s}
-.core b{color:#bff6ff;font:700 18px 'Orbitron',sans-serif;letter-spacing:4px;text-shadow:0 0 12px #00dfff}
+ width: 100%;
+max-width: 700px;
+margin: auto;
   padding: 25px 20px;
 }
 
